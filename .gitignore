@@ -1,0 +1,18 @@
+# Node modules
+node_modules/
+
+# React build folder
+build/
+
+# Vagrant files
+.vagrant/
+
+# Logs
+npm-debug.log*
+
+# Environment files
+.env
+
+# OS files
+.DS_Store
+Thumbs.db

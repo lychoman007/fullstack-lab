@@ -1,0 +1,29 @@
+version: "3.8"
+
+services:
+  frontend:
+    build: ./frontend
+
+    ports:
+      - "3000:80"
+
+    depends_on:
+      - backend
+
+  backend:
+    build: ./backend
+
+    container_name: backend
+
+    depends_on:
+      - postgres
+
+  postgres:
+    image: postgres:15
+
+    container_name: postgres
+
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: 1234
+      POSTGRES_DB: appdb
