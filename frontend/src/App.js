@@ -8,14 +8,17 @@ function App() {
 
     fetch("/api")
       .then(res => res.json())
-      .then(data => setMessage(data.message));
+      .then(data => setMessage(data.message))
+      .catch(() => setMessage("Backend is unavailable right now."));
 
   }, []);
 
   return (
-    <div>
-      <h1>React Frontend</h1>
+    <div className="App">
+      <div className="App-header">
+        <h1>Fullstack Lab</h1>
       <h2>{message}</h2>
+      </div>
     </div>
   );
 }
