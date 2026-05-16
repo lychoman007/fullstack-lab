@@ -15,8 +15,8 @@ Vagrant.configure("2") do |config|
   config.vm.network "forwarded_port", guest: 9000, host: 9000
 
   config.vm.provider "virtualbox" do |vb|
-    vb.memory = 3072
-    vb.cpus = 2
+    vb.memory = 6144
+    vb.cpus = 4
   end
 
   config.vm.provision "shell", inline: <<-SHELL
